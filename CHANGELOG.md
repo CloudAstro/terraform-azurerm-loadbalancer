@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/CloudAstro/terraform-azurerm-loadbalancer/compare/v1.0.0...v1.1.0) (2026-06-19)
+
+
+### Features
+
+* bump tf and provider version ([1e269a5](https://github.com/CloudAstro/terraform-azurerm-loadbalancer/commit/1e269a52377b5b7ef2c5489a2938d8fff66b3240))
+
 ## 1.0.0 (2025-07-11)
 
 
